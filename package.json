@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "aos": "^2.3.4",
+    "axios": "^1.13.2",
+    "framer-motion": "^12.26.2",
+    "react": "^19.2.3",
+    "sweetalert2": "^11.26.17",
+    "swiper": "^12.0.3",
+    "typed.js": "^2.1.0"
+  }
+}
